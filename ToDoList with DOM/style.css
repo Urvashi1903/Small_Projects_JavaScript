@@ -1,0 +1,34 @@
+body{
+    background-color: rgb(187, 213, 204);
+}
+
+.container{
+    background-color: white;
+    border: 2px solid rgb(182, 223, 209);
+    border-radius: 20px;
+    margin: 5px auto;
+    padding:3vh;
+    width: 50vh;
+    font-family: cursive;
+}
+
+h1{
+    text-align: center;
+    /* text-decoration: underline black 1px; */
+}
+
+button{
+    border-radius: 7px;
+    margin-left: 10px;
+}
+
+#addTaskBtn{
+    background-color: rgb(138, 233, 167);
+    border-color: rgb(138, 233, 167);
+}
+
+.delete{
+    background-color: rgb(240, 114, 114);
+    border-color: rgb(240, 114, 114);
+    margin-top: 7px;
+}
